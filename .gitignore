@@ -1,0 +1,26 @@
+# Delphi / RAD Studio
+*.dcu
+*.~*
+*.local
+*.identcache
+*.stat
+*.dproj.local
+*.map
+*.rsm
+*.tds
+*.dll
+
+# Pastas geradas
+__history/
+Win32/
+Win64/
+Debug/
+Release/
+
+# Configurações do usuário
+*.ini
+*.cfg
+
+# Backup
+*.bak
+*.tmp

@@ -1,0 +1,7 @@
+script_db_pg_1 RCDATA "..\libraries\scripts\postgres\pg_v1_initial.sql"
+script_db_pg_2 RCDATA "..\libraries\scripts\postgres\pg_v2_fn_get_qtd_venda_modelo.sql"
+script_db_pg_3 RCDATA "..\libraries\scripts\postgres\pg_v3_fn_get_qtd_venda_modelo_cliente.sql"
+script_db_pg_4 RCDATA "..\libraries\scripts\postgres\pg_v4_fn_get_qtd_cliente_sem_venda.sql"
+script_db_pg_5 RCDATA "..\libraries\scripts\postgres\pg_v5_fn_get_clientes_sorteados.sql"
+script_db_pg_6 RCDATA "..\libraries\scripts\postgres\pg_v6_proc_excluir_vendas_clientes_nao_sorteados.sql"
+script_db_pg_rc RCDATA "..\Resources\scripts-db-postgres.rc"
